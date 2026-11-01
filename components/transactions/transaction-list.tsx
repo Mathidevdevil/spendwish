@@ -240,7 +240,7 @@ export function TransactionList({
                   <div
                     key={tx.id}
                     onClick={() => setEditingTarget(tx)}
-                    className="p-3.5 sm:p-4 rounded-[18px] border border-border/80 bg-surface hover:border-border transition-all shadow-xs cursor-pointer group flex items-center justify-between gap-3"
+                    className="p-3.5 sm:p-4 rounded-[18px] border border-border/80 bg-surface hover:border-border/90 hover:shadow-md hover:-translate-y-[1px] transition-all duration-200 shadow-xs cursor-pointer group flex items-center justify-between gap-3"
                     style={{
                       boxShadow: "0 1px 2px 0 rgba(0, 0, 0, 0.05), var(--inner-highlight)",
                     }}

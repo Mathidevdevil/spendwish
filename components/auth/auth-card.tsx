@@ -102,6 +102,26 @@ export function AuthCard({ title, description, children }: AuthCardProps) {
             </div>
           </div>
 
+          {/* Floating Category Pills (Copilot/Linear aesthetic) */}
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 shadow-xs">
+              <span>☕</span>
+              <span>Daily Spends</span>
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 shadow-xs">
+              <span>✈️</span>
+              <span>Travel Budgets</span>
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-purple-500/10 text-purple-400 border border-purple-500/20 shadow-xs">
+              <span>🤖</span>
+              <span>AI Insights</span>
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 shadow-xs">
+              <span>🛡️</span>
+              <span>Zero-Leak RLS</span>
+            </span>
+          </div>
+
           {/* 3 Value Props */}
           <div className="grid grid-cols-1 gap-3 pt-2">
             <div className="flex items-center gap-3 text-xs text-muted-foreground">

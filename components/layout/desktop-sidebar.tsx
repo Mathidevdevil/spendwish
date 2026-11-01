@@ -89,9 +89,12 @@ export function DesktopSidebar({
               <span className="font-bold text-base leading-tight tracking-tight text-foreground truncate">
                 Spendwise
               </span>
-              <span className="text-[10px] uppercase font-mono tracking-wider text-muted-foreground">
-                Fintech Engine
-              </span>
+              <div className="flex items-center gap-1.5">
+                <span className="text-[10px] uppercase font-mono tracking-wider text-muted-foreground">
+                  Fintech Engine
+                </span>
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" title="System online" />
+              </div>
             </div>
           )}
         </Link>

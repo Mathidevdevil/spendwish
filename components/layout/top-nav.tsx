@@ -8,6 +8,7 @@ import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./theme-toggle";
 import { UserMenu } from "./user-menu";
 import { CommandPalette } from "./command-palette";
+import { CurrencySwitcher } from "./currency-switcher";
 import { Button } from "@/components/ui/button";
 import { transactionModal } from "@/hooks/use-transaction-modal";
 import { cn } from "@/lib/utils";
@@ -135,11 +136,14 @@ export function TopNav({ userEmail, userName, avatarUrl }: TopNavProps) {
               title="Search or commands (Ctrl+K / Cmd+K)"
             >
               <Search className="h-3.5 w-3.5 text-muted-foreground" />
-              <span className="hidden md:inline">Search...</span>
+              <span className="hidden md:inline font-medium">Search...</span>
               <kbd className="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono text-muted-foreground bg-surface-elevated border border-border/60 rounded">
                 ⌘K
               </kbd>
             </button>
+
+            {/* Global Currency Switcher */}
+            <CurrencySwitcher />
 
             {/* Desktop Quick-Add Button (Gradient Accent) */}
             <Button

@@ -4,13 +4,13 @@
 
 @layer base {
   :root {
-    --background: 220 14% 97%; /* #F5F6F8 */
+    --background: 220 20% 98%; /* Ultra clean pearl #F8FAFC */
     --foreground: 222 47% 11%; /* #0F172A */
 
-    --surface: 0 0% 100%; /* #FFFFFF */
+    --surface: 0 0% 100%; /* Pure white #FFFFFF */
     --surface-foreground: 222 47% 11%;
 
-    --surface-elevated: 0 0% 100%;
+    --surface-elevated: 210 20% 98%;
     --surface-elevated-foreground: 222 47% 11%;
 
     --card: 0 0% 100%;
@@ -19,7 +19,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
 
-    --primary: 158 64% 42%; /* #10B981 */
+    --primary: 160 84% 39%; /* Vibrant fintech Emerald #059669 */
     --primary-foreground: 0 0% 100%;
 
     --secondary: 215 16% 93%;
@@ -28,66 +28,70 @@
     --muted: 215 16% 93%;
     --muted-foreground: 215 16% 47%; /* #64748B */
 
-    --accent: 158 64% 42%;
+    --accent: 160 84% 39%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 350 89% 60%; /* Rose #FB7185 */
     --destructive-foreground: 0 0% 100%;
 
-    --income: 158 64% 42%; /* #10B981 */
+    --income: 158 72% 38%; /* #059669 */
     --expense: 350 89% 60%; /* #FB7185 */
     --warning: 38 92% 50%; /* #FBBF24 */
     --info: 199 89% 48%; /* #38BDF8 */
 
     --border: 215 25% 91%; /* rgba(15,23,42,0.08) */
     --input: 215 25% 91%;
-    --ring: 158 64% 42%;
+    --ring: 160 84% 39%;
 
-    --radius: 0.75rem;
-    --inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    --radius: 0.875rem;
+    --inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    --card-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.04), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
+    --card-shadow-hover: 0 4px 16px -2px rgba(15, 23, 42, 0.08), 0 12px 24px -4px rgba(15, 23, 42, 0.04);
   }
 
   .dark {
-    --background: 218 29% 5.5%; /* #0A0D12 */
-    --foreground: 216 28% 93%; /* #E8ECF2 */
+    --background: 222 47% 5%; /* Obsidian Navy #06090E */
+    --foreground: 214 32% 93%; /* Crisp Titanium #E9EFF6 */
 
-    --surface: 218 24% 9%; /* #11151C */
-    --surface-foreground: 216 28% 93%;
+    --surface: 222 41% 8%; /* Deep Slate #0C1118 */
+    --surface-foreground: 214 32% 93%;
 
-    --surface-elevated: 219 23% 12%; /* #171C25 */
-    --surface-elevated-foreground: 216 28% 93%;
+    --surface-elevated: 222 36% 11%; /* #111823 */
+    --surface-elevated-foreground: 214 32% 93%;
 
-    --card: 218 24% 9%; /* #11151C */
-    --card-foreground: 216 28% 93%;
+    --card: 222 41% 8%;
+    --card-foreground: 214 32% 93%;
 
-    --popover: 219 23% 12%; /* #171C25 */
-    --popover-foreground: 216 28% 93%;
+    --popover: 222 36% 11%;
+    --popover-foreground: 214 32% 93%;
 
-    --primary: 158 64% 52%; /* Emerald #34D399 */
-    --primary-foreground: 220 29% 5.5%;
+    --primary: 158 64% 52%; /* Radiant Emerald #34D399 */
+    --primary-foreground: 222 47% 5%;
 
-    --secondary: 219 23% 12%;
-    --secondary-foreground: 216 28% 93%;
+    --secondary: 222 36% 11%;
+    --secondary-foreground: 214 32% 93%;
 
-    --muted: 219 23% 12%;
-    --muted-foreground: 219 14% 60%; /* #8B95A7 */
+    --muted: 222 36% 11%;
+    --muted-foreground: 218 16% 62%; /* #93A0B4 */
 
     --accent: 158 64% 52%;
-    --accent-foreground: 220 29% 5.5%;
+    --accent-foreground: 222 47% 5%;
 
     --destructive: 350 89% 60%; /* #FB7185 */
-    --destructive-foreground: 220 29% 5.5%;
+    --destructive-foreground: 222 47% 5%;
 
     --income: 158 64% 52%; /* #34D399 */
     --expense: 350 89% 60%; /* #FB7185 */
     --warning: 38 92% 50%; /* #FBBF24 */
     --info: 199 89% 48%; /* #38BDF8 */
 
-    --border: 218 20% 16%; /* rgba(255,255,255,0.08) */
-    --input: 218 20% 16%;
+    --border: 220 25% 14%; /* Hairline border */
+    --input: 220 25% 14%;
     --ring: 158 64% 52%;
 
-    --inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    --inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.45);
+    --card-shadow-hover: 0 8px 30px -4px rgba(0, 0, 0, 0.65), 0 0 15px -3px rgba(52, 211, 153, 0.12);
   }
 }
 
@@ -97,10 +101,10 @@
   }
   html {
     scrollbar-gutter: stable;
-    scroll-padding-top: 4rem;
+    scroll-padding-top: 4.5rem;
   }
   body {
-    @apply bg-background text-foreground antialiased min-h-[100dvh] selection:bg-emerald-500/20 selection:text-emerald-400 font-sans;
+    @apply bg-background text-foreground antialiased min-h-[100dvh] selection:bg-emerald-500/25 selection:text-emerald-300 font-sans;
     text-rendering: optimizeLegibility;
     font-optical-sizing: auto;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
@@ -108,6 +112,15 @@
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display), system-ui, -apple-system, sans-serif;
   }
+}
+
+/* Atmospheric Ambient Glows */
+.ambient-glow-emerald {
+  background: radial-gradient(circle at 50% 0%, rgba(52, 211, 153, 0.12) 0%, transparent 70%);
+}
+
+.ambient-glow-cyan {
+  background: radial-gradient(circle at 100% 0%, rgba(34, 211, 238, 0.10) 0%, transparent 60%);
 }
 
 /* Shared page container across all views */
@@ -155,22 +168,25 @@ html.lenis body {
   
   /* Brand primary gradient button */
   .btn-gradient {
-    @apply relative overflow-hidden bg-gradient-to-r from-emerald-400 to-cyan-400 text-slate-950 font-semibold shadow-md shadow-emerald-500/20 hover:shadow-emerald-500/30 hover:brightness-105 active:scale-[0.98] transition-all;
+    @apply relative overflow-hidden bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 text-slate-950 font-semibold shadow-md shadow-emerald-500/20 hover:shadow-emerald-500/30 hover:brightness-105 active:scale-[0.98] transition-all;
   }
 
   /* Deep surface with hairline border & subtle inner top highlight */
   .card-fintech {
-    @apply rounded-[20px] border border-border/80 bg-card text-card-foreground shadow-xs transition-all duration-200;
-    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), var(--inner-highlight);
+    @apply rounded-[22px] border border-border/80 bg-surface text-card-foreground transition-all duration-200;
+    box-shadow: var(--card-shadow), var(--inner-highlight);
+  }
+  .card-fintech:hover {
+    box-shadow: var(--card-shadow-hover), var(--inner-highlight);
   }
 
   /* Hero card with subtle colored glow */
   .card-hero {
-    @apply rounded-[28px] border border-border/80 bg-card text-card-foreground relative overflow-hidden;
-    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.15), var(--inner-highlight);
+    @apply rounded-[28px] border border-border/80 bg-surface text-card-foreground relative overflow-hidden;
+    box-shadow: 0 8px 32px -4px rgba(0, 0, 0, 0.35), var(--inner-highlight);
   }
 
-  /* Glass backdrop ONLY for floating elements */
+  /* Glass backdrop for floating elements */
   .floating-glass {
     @apply bg-background/80 backdrop-blur-xl border border-border/80 shadow-lg;
   }

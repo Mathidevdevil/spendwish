@@ -84,7 +84,7 @@ export function BudgetCard({ budget, onEdit }: BudgetCardProps) {
   return (
     <>
       <Card
-        className="rounded-[20px] border-border/80 bg-surface p-5 shadow-xs hover:border-border transition-all flex flex-col justify-between"
+        className="rounded-[22px] border-border/80 bg-surface p-5 shadow-xs hover:border-border/90 hover:shadow-md hover:-translate-y-[1px] transition-all duration-200 flex flex-col justify-between group"
         style={{
           boxShadow: "0 1px 3px 0 rgba(0, 0, 0, 0.1), var(--inner-highlight)",
         }}

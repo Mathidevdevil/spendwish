@@ -75,7 +75,7 @@ export function TripCard({ trip, onEdit }: TripCardProps) {
   return (
     <>
       <Card
-        className="group relative rounded-[20px] border-border/80 bg-surface shadow-xs hover:border-border transition-all overflow-hidden flex flex-col justify-between"
+        className="group relative rounded-[22px] border-border/80 bg-surface shadow-xs hover:border-border/90 hover:shadow-lg hover:-translate-y-[2px] transition-all duration-300 overflow-hidden flex flex-col justify-between"
         style={{
           boxShadow: "0 1px 3px 0 rgba(0, 0, 0, 0.1), var(--inner-highlight)",
         }}

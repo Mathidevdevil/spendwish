@@ -140,18 +140,23 @@ export function DashboardView() {
         {/* 6-Month Income vs Expense Trend */}
         <RevealCard className="lg:col-span-7">
           <Card
-            className="rounded-[20px] border-border/80 bg-surface p-5 shadow-xs h-full"
+            className="rounded-[24px] border-border/80 bg-surface p-5 sm:p-6 shadow-xs h-full hover:border-border transition-all duration-200"
             style={{
               boxShadow: "0 1px 3px 0 rgba(0, 0, 0, 0.1), var(--inner-highlight)",
             }}
           >
-            <CardHeader className="p-0 pb-3">
-              <CardTitle className="text-sm font-semibold flex items-center gap-2 text-foreground">
-                <BarChart3 className="h-4 w-4 text-primary" />
+            <CardHeader className="p-0 pb-3 flex flex-row items-center justify-between">
+              <CardTitle className="text-sm font-bold flex items-center gap-2.5 text-foreground">
+                <div className="h-7 w-7 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center border border-emerald-500/20">
+                  <BarChart3 className="h-4 w-4" />
+                </div>
                 <span>Cash Flow (Last 6 Months)</span>
               </CardTitle>
+              <span className="text-[10px] font-mono uppercase text-muted-foreground bg-surface-elevated px-2 py-0.5 rounded-full border border-border/60">
+                Inflow vs Outflow
+              </span>
             </CardHeader>
-            <CardContent className="p-0 pt-1">
+            <CardContent className="p-0 pt-2">
               <IncomeExpenseTrendChart data={trend} isLoading={isLoading} />
             </CardContent>
           </Card>
@@ -160,18 +165,23 @@ export function DashboardView() {
         {/* Category Expense Donut Chart */}
         <RevealCard className="lg:col-span-5">
           <Card
-            className="rounded-[20px] border-border/80 bg-surface p-5 shadow-xs h-full"
+            className="rounded-[24px] border-border/80 bg-surface p-5 sm:p-6 shadow-xs h-full hover:border-border transition-all duration-200"
             style={{
               boxShadow: "0 1px 3px 0 rgba(0, 0, 0, 0.1), var(--inner-highlight)",
             }}
           >
-            <CardHeader className="p-0 pb-3">
-              <CardTitle className="text-sm font-semibold flex items-center gap-2 text-foreground">
-                <PieChartIcon className="h-4 w-4 text-primary" />
+            <CardHeader className="p-0 pb-3 flex flex-row items-center justify-between">
+              <CardTitle className="text-sm font-bold flex items-center gap-2.5 text-foreground">
+                <div className="h-7 w-7 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center border border-cyan-500/20">
+                  <PieChartIcon className="h-4 w-4" />
+                </div>
                 <span>Expense by Category</span>
               </CardTitle>
+              <span className="text-[10px] font-mono uppercase text-muted-foreground bg-surface-elevated px-2 py-0.5 rounded-full border border-border/60">
+                {categoryBreakdown.length} Categories
+              </span>
             </CardHeader>
-            <CardContent className="p-0 pt-1">
+            <CardContent className="p-0 pt-2">
               <CategoryDonutChart
                 data={categoryBreakdown}
                 isLoading={isLoading}
@@ -186,18 +196,23 @@ export function DashboardView() {
         {/* Recent Transactions */}
         <RevealCard className="lg:col-span-5 h-full">
           <Card
-            className="rounded-[20px] border-border/80 bg-surface p-5 shadow-xs flex flex-col justify-between h-full"
+            className="rounded-[24px] border-border/80 bg-surface p-5 sm:p-6 shadow-xs flex flex-col justify-between h-full hover:border-border transition-all duration-200"
             style={{
               boxShadow: "0 1px 3px 0 rgba(0, 0, 0, 0.1), var(--inner-highlight)",
             }}
           >
-            <CardHeader className="p-0 pb-3">
-              <CardTitle className="text-sm font-semibold flex items-center gap-2 text-foreground">
-                <Receipt className="h-4 w-4 text-primary" />
+            <CardHeader className="p-0 pb-3 flex flex-row items-center justify-between">
+              <CardTitle className="text-sm font-bold flex items-center gap-2.5 text-foreground">
+                <div className="h-7 w-7 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center border border-emerald-500/20">
+                  <Receipt className="h-4 w-4" />
+                </div>
                 <span>Recent Transactions</span>
               </CardTitle>
+              <span className="text-[10px] font-mono uppercase text-muted-foreground bg-surface-elevated px-2 py-0.5 rounded-full border border-border/60">
+                Live Ledger
+              </span>
             </CardHeader>
-            <CardContent className="p-0 pt-1 flex-1">
+            <CardContent className="p-0 pt-2 flex-1">
               <RecentTransactions
                 transactions={recentTxData?.items || []}
                 isLoading={isTxLoading}
@@ -209,18 +224,23 @@ export function DashboardView() {
         {/* Monthly Budgets Tracking */}
         <RevealCard className="lg:col-span-4 h-full">
           <Card
-            className="rounded-[20px] border-border/80 bg-surface p-5 shadow-xs flex flex-col justify-between h-full"
+            className="rounded-[24px] border-border/80 bg-surface p-5 sm:p-6 shadow-xs flex flex-col justify-between h-full hover:border-border transition-all duration-200"
             style={{
               boxShadow: "0 1px 3px 0 rgba(0, 0, 0, 0.1), var(--inner-highlight)",
             }}
           >
-            <CardHeader className="p-0 pb-3">
-              <CardTitle className="text-sm font-semibold flex items-center gap-2 text-foreground">
-                <Layers className="h-4 w-4 text-primary" />
+            <CardHeader className="p-0 pb-3 flex flex-row items-center justify-between">
+              <CardTitle className="text-sm font-bold flex items-center gap-2.5 text-foreground">
+                <div className="h-7 w-7 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center border border-purple-500/20">
+                  <Layers className="h-4 w-4" />
+                </div>
                 <span>Monthly Budget Tracking</span>
               </CardTitle>
+              <span className="text-[10px] font-mono uppercase text-muted-foreground bg-surface-elevated px-2 py-0.5 rounded-full border border-border/60">
+                {budgets.length} Targets
+              </span>
             </CardHeader>
-            <CardContent className="p-0 pt-1 flex-1">
+            <CardContent className="p-0 pt-2 flex-1">
               <DashboardBudgetProgress
                 budgets={budgets}
                 isLoading={isBudgetsLoading}
