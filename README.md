@@ -5,7 +5,7 @@
 A complete, production-quality personal finance and travel management web application built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **Supabase (Postgres + Auth + RLS)**, **TanStack Query**, and the **Anthropic Claude SDK**.
 
 Spendwise is built with a **mobile-first layout** (sidebar on desktop, bottom navigation bar on mobile), **optimistic UI updates**, **Indian number formatting (₹ Lakh/Crore grouping)**, **database-level aggregation RPCs**, **threshold warnings (80% & 100%)**, and **smart AI receipt & natural language parsing**.
-Expenses tracking everyday 
+Expenses tracking everyday and every time 
 ---
 
 ## 🏗️ Architecture Overview
